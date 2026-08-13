@@ -1,0 +1,19 @@
+{
+  "name": "funny-bones",
+  "version": "1.0.0",
+  "description": "funny bones tracking discord bot",
+  "license": "ISC",
+  "author": "Violet Cathcart",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "node --check index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "dotenv": "^16.4.5",
+    "mongoose": "^9.9.2"
+  }
+}
